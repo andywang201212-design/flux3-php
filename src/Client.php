@@ -11,4 +11,3 @@ class Client
         return self::HOMEPAGE;
     }
 }
-
