@@ -1,0 +1,22 @@
+{
+    "name": "andywang201212-design/flux3",
+    "description": "PHP helper for Flux 3 – AI image and video generator (https://flux3-ai.com)",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://flux3-ai.com/",
+    "keywords": ["ai", "image-generation", "video-generation", "flux-3"],
+    "authors": [{"name": "Flux 3", "homepage": "https://flux3-ai.com/"}],
+    "require": {"php": ">=7.4"},
+    "autoload": {"psr-4": {"Flux3\\": "src/"}}
+}
+
+
+
+
+
+
+
+
+
+
+
